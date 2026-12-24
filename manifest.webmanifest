@@ -3,7 +3,7 @@
   "short_name": "Nakliye",
   "description": "Nakliye işleri, paslanan işler, plakalar ve komisyonlar",
   "lang": "tr",
-  "id": "./",
+  "id": "/nakliye-takip/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
